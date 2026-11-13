@@ -141,9 +141,9 @@ class GridCPShaving(object):
                 if  (len(peakDf) == 1):
 
                     if (Area == 'PJM RTO'):
-                        minLoad = 135000
+                        minLoad = 145000
                     else:
-                        minLoad = 8900
+                        minLoad = 9200
 
                     peakStartTime = peakDf['timestamp'][0]  + timedelta(hours =-1)
                     oneHourAftPeakHour = peakDf['timestamp'][0]  + timedelta(hours =1)
@@ -222,8 +222,8 @@ class GridCPShaving(object):
 
             sql_query = "SELECT TOP (5) timestamp \
                 FROM  " + forecastTbl + \
-            " WHERE (Peak > 0) AND (timestamp >= '2025-6-1') and \
-            (timestamp < '2025-10-1') and \
+            " WHERE (Peak > 0) AND (timestamp >= '2027-6-1') and \
+            (timestamp < '2027-10-1') and \
             (HrlyForecstLoad / ForecstNumReads) > "  + str(minLoad)  + \
             " order by (HrlyForecstLoad / ForecstNumReads) desc"
 

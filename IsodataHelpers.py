@@ -522,7 +522,7 @@ class IsodataHelpers(object):
             cursor.close()
             connection.commit()
         except Exception as e:
-               print(e)
+               print("call procedure", function_name, params,e)
         finally:
             connection.close()
             return results
