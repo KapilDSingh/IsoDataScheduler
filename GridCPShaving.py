@@ -25,7 +25,7 @@ class GridCPShaving(object):
                prominenceHgt = 1
 
             else:
-                minLoadHeight = 135000
+                minLoadHeight = 142000
                 prominenceHgt = 3
 
             if (isHrly == True):
@@ -78,12 +78,10 @@ class GridCPShaving(object):
         if (Area == 'ps') and isHrly == False:
             DataTbl = 'forecastTbl'
         elif (Area == 'ps') and isHrly == True:
-            DiagnosticsTbl = 'psHrlyDiagnosticTbl'
             DataTbl = 'psHrlyForecstTbl'
         elif (Area == 'PJM RTO') and isHrly == False:
             DataTbl = 'rtoForecastTbl'
         elif (Area == 'PJM RTO') and isHrly == True:
-            DiagnosticsTbl = 'rtoHrlyDiagnosticTbl'
             DataTbl = 'rtoHrlyForecstTbl'
 
         forecastDf = None
